@@ -1,0 +1,86 @@
+@import "tailwindcss";
+@source not "../docs";
+
+:root {
+  --cv-primary: #D6281C;
+  --cv-primary-dark: #B71F15;
+  --cv-primary-ink: #1F4E82;
+  --cv-on-primary: #FFFFFF;
+  --cv-accent: #9BC0E8;
+  --cv-light-green: #A7CBEF;
+  --cv-dark-surface: #002D64;
+  --cv-dark-card: #093973;
+  --cv-canvas: #F2F6FB;
+  --cv-border: #CFDCEB;
+}
+
+@theme {
+  --font-display: "Bowlby One", "Impact", sans-serif;
+  --font-sans: "Gelasio", Georgia, "Times New Roman", serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-padding-top: 7.5rem;
+  }
+
+  h1,
+  h2,
+  .font-display {
+    font-family: var(--font-display);
+    font-weight: 400 !important;
+    letter-spacing: 0.015em;
+  }
+}
+
+.wood-grain-band {
+  background-image:
+    repeating-linear-gradient(
+      90deg,
+      rgba(155, 192, 232, 0.05) 0px,
+      rgba(155, 192, 232, 0.05) 2px,
+      transparent 2px,
+      transparent 16px
+    ),
+    linear-gradient(135deg, #001B3D 0%, #002D64 55%, #0B3E7A 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@page {
+  size: letter;
+  margin: 0.45in;
+}
+
+@media print {
+  html,
+  body {
+    background: #ffffff !important;
+    color: #002D64 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}
+
+@keyframes voiceBar {
+  0%,
+  100% {
+    transform: scaleY(0.35);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Mirt and Dirt LLC",
+  "description": "Mirt and Dirt LLC | Forestry Mulching & Land Grading — Lakeland, FL 33813\n4939 Luce Rd, Lakeland, FL 33813 · (863) 604-4356\nForestry Mulching • Land Grading • Site Prep • Driveway & Perimeter Clearing",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
